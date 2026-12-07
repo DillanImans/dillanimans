@@ -40,7 +40,9 @@ Reviewer, EMA4MICCAI 2026 (MICCAI workshop)
 ### 🛠️ Technical Skills
 **Programming Languages** — Python · C/C++ · Java · TypeScript
 
-**Vision & ML** — PyTorch · NumPy · Pandas · scikit-learn · OpenCV · ONNX
+**Vision & ML** — PyTorch · scikit-learn · OpenCV · ONNX
+
+**Robotics** — ROS 2 · C++
 
 **Medical Imaging** — MONAI · nnU-Net · SimpleITK · NiBabel · pydicom
 
