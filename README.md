@@ -1,7 +1,7 @@
 ## About Me
 > [GoogleScholar](https://scholar.google.com/citations?user=o-TtUq0AAAAJ&hl=en) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/dillanimans/) &nbsp; · &nbsp; [CV](DillanImansCV.pdf)
 
-I'm a computer vision researcher at [CAMP TUM](https://www.cs.cit.tum.de/camp/start/) and M.Sc. student in the Elite Master's Program AI in Biomedicine at TU Munich. My work spans multimodal perception for surgical and robotic settings (scene understanding, world modeling from surgical video, self-supervised representations) and medical image analysis (segmentation, domain adaptation, cross-modal learning for MRI, CT, fundus). Interested in embodied AI, especially VLAs and world models for real-world robots.
+I'm a computer vision researcher at [CAMP TUM](https://www.cs.cit.tum.de/camp/start/) and M.Sc. student in the Elite Master's Program AI in Biomedicine at TU Munich. My work spans multimodal perception for surgical and robotic settings (scene understanding, world modeling from surgical video, self-supervised representations) and medical image analysis (segmentation, domain adaptation, cross-modal learning for MRI, CT, fundus). Interested in embodied AI, especially VLAs and world models for real-world robots. Increasingly focused on the systems side, building C++/ROS 2 perception pipelines that bring learned models onto real hardware.
 
 Reach out, I'd love to talk: dillanimansbusiness@gmail.com
 
@@ -35,6 +35,7 @@ Reviewer, EMA4MICCAI 2026 (MICCAI workshop)
 ### 👾 Projects
 - [Haptic Needle Teleoperation](https://github.com/DillanImans/haptic-needle-teleoperation) — *work in progress, HEX lab, TUM.* A teleoperation setup where a Force Dimension haptic device drives a Franka arm carrying a needle, with multimodal operator feedback (haptic, vibration, audio, tongue-based tactile). Built with C++ and ROS 2.
 - [Vigilia Mundi](https://vigiliamundi.com) — a live geospatial tracking dashboard that ingests automated epidemic and disaster feeds into a Postgres backend to visualize global alerts on an interactive map. Built with Next.js, FastAPI and PostgreSQL.
+- [Sui Generis](https://suigeneris.mov) - a personal film review site where you walk through a cinema lobby, and each film opens as its own themed page with ratings across 12 categories. Built with Next.js, React Three Fiber and GSAP.
 
 ### 🛠️ Technical Skills
 **Programming Languages** — Python · C/C++ · Java · TypeScript
