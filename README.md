@@ -52,5 +52,5 @@ Reviewer, EMA4MICCAI 2026 (MICCAI workshop)
 
 ### 🪐 Misc
 - Languages: English, Indonesian (Fluent) || Mandarin, Korean (Conversational) || German (B1)
-- Hobbies: Cooking, Piano, Basketball, Movies
+- Hobbies: Piano, Basketball, Movies
 - Letterboxd: https://letterboxd.com/onigoaki/
