@@ -1,7 +1,7 @@
 ## About Me
 > [GoogleScholar](https://scholar.google.com/citations?user=o-TtUq0AAAAJ&hl=en) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/dillanimans/) &nbsp; · &nbsp; [CV](DillanImansCV.pdf)
 
-I'm a computer vision researcher at [CAMP TUM](https://www.cs.cit.tum.de/camp/start/) and M.Sc. student in the Elite Master's Program AI in Biomedicine at TU Munich. My work spans multimodal perception for surgical and robotic settings (scene understanding, world modeling from surgical video, self-supervised representations) and medical image analysis (segmentation, domain adaptation, cross-modal learning for MRI, CT, fundus). Interested in embodied AI, especially VLAs and world models for real-world robots. Increasingly focused on the systems side, building C++/ROS 2 perception pipelines that bring learned models onto real hardware.
+I'm an AI researcher at [CAMP TUM](https://www.cs.cit.tum.de/camp/start/) and M.Sc. student in the Elite Master's Program AI in Biomedicine at TU Munich. My work spans multimodal perception for surgical and robotic settings (scene understanding, world modeling from surgical video, self-supervised representations) and medical image analysis (segmentation, domain adaptation, cross-modal learning for MRI, CT, fundus). Interested in embodied AI, especially VLAs and world models for real-world robots. Increasingly focused on the systems side, building C++/ROS 2 perception pipelines that bring learned models onto real hardware.
 
 Reach out, I'd love to talk: dillanimansbusiness@gmail.com
 
@@ -19,9 +19,9 @@ Reach out, I'd love to talk: dillanimansbusiness@gmail.com
 - Acknowledged for dataset annotation support: Zeng, Z., Xu, M., Jiang, J., et al. SurgΣ: A Spectrum of Large-Scale Multimodal Data and Foundation Models for Surgical Intelligence. Preprint. https://arxiv.org/abs/2603.16822.
 
 ### 🚀 Professional Experiences
-- (2026.10 - Present) Graduate Computer Vision Researcher @ [CAMP TUM](https://www.cs.cit.tum.de/camp/start/)
-- (2024.10 - 2026.06) Undergraduate Computer Vision Researcher & Engineer @ [Superintelligence Lab SKKU](http://monet.skku.edu/main/)
-- (2024.06 - 2026.06) Undergraduate Computer Vision Researcher @ [Labren CUHK](http://www.labren.org/mm/)
+- (2026.10 - Present) Graduate AI Researcher @ [CAMP TUM](https://www.cs.cit.tum.de/camp/start/)
+- (2024.10 - 2026.06) Undergraduate AI Researcher & Engineer @ [Superintelligence Lab SKKU](http://monet.skku.edu/main/)
+- (2024.06 - 2026.06) Undergraduate AI Researcher @ [Labren CUHK](http://www.labren.org/mm/)
 - (2024.02 - 2024.10) Undergraduate AI Researcher @ [Infolab SKKU](https://infolab.skku.edu/)
 
 ### 🎓 Education
